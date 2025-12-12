@@ -1,0 +1,5 @@
+pandas
+requests
+tqdm
+youtube-transcript-api
+yfinance
