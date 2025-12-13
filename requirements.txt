@@ -9,3 +9,7 @@ tqdm
 torch
 nltk
 pytube
+yt_dlp
+openai-whisper
+whisper-openai
+transformers
