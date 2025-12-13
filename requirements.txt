@@ -1,5 +1,11 @@
-pandas
 requests
-tqdm
 youtube-transcript-api
+pandas
+numpy
+scikit-learn
+matplotlib
 yfinance
+tqdm
+torch
+nltk
+pytube
