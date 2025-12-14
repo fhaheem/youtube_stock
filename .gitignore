@@ -1,4 +1,10 @@
+# Ignore virtual environment folders
 stable_venv/
 .venv/
+venv/
+
+# Ignore Python cache files
 __pycache__/
-data/
+*.pycstable_venv/
+.venv/
+.idea/

@@ -13,3 +13,4 @@ yt_dlp
 openai-whisper
 whisper-openai
 transformers
+tabulate
